@@ -26,7 +26,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - id: config
-        uses: ory/ci/conventional_commit_config@3d7461b365de1bbdb102ecc50d5b9bc8af47e641 # master
+        uses: ory/ci/conventional_commit_config@3cb627ebb824e846573c7bb6fec511158b51267d # master
         with:
           config_path: .github/conventional_commits.json
           default_types: |
