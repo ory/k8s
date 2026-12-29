@@ -318,4 +318,5 @@ file + environment value file.
 
 `helm install kratos ory/kratos -f values-wrapper.yaml -f ../my-env-values.yaml `
 
-You can see example of referencing values [here](https://github.com/ory/k8s/blob/master/hacks/values/kratos/default.yaml)
+You can see example of referencing values
+[here](https://github.com/ory/k8s/blob/master/hacks/values/kratos/default.yaml)
